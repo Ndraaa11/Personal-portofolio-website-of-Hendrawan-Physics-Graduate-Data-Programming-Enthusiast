@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pizza Sales Analysis — Exploratory Data Analysis of 2015 pizza sales performance by Hendrawan."
+    />
+    <title>Pizza Sales Analysis | Hendrawan Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="pizza-project-page">
+    <!-- =========================================================
+         NAVBAR
+         ========================================================= -->
+    <nav class="navbar">
+      <a href="index.html" class="logo">H.</a>
+
+      <a href="index.html#projects" class="back-button">
+        ← Back to Portfolio
+      </a>
+    </nav>
+
+    <!-- =========================================================
+       PIZZA SALES PROJECT — 01. HERO
+    ========================================================== -->
+    <header class="pizza-hero">
+      <div class="pizza-container">
+        <p class="section-subtitle">
+          DATA ANALYSIS PROJECT · EXPLORATORY DATA ANALYSIS
+        </p>
+        <h1>PIZZA SALES<br /><span>ANALYSIS</span></h1>
+        <p class="pizza-hero-description">
+          An analysis of pizza sales performance throughout 2015 to understand
+          sales patterns, identify top-performing products, and uncover insights
+          that can support business decision-making.
+        </p>
+        <div class="pizza-tags" aria-label="Project tools">
+          <span>Microsoft Excel</span>
+          <span>Data Cleaning</span>
+          <span>Exploratory Data Analysis</span>
+          <span>Pivot Table</span>
+          <span>Data Visualization</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 02. PROJECT OVERVIEW
+      ========================================================== -->
+      <section class="pizza-section">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">PROJECT OVERVIEW</p>
+            <h2>Understanding Sales Performance</h2>
+          </div>
+
+          <div class="pizza-overview-grid">
+            <article class="pizza-overview-copy">
+              <h3>About This Project</h3>
+              <p>
+                This project focuses on analyzing pizza sales performance from
+                January to December 2015. The analysis examines product
+                performance, categories, pizza sizes, and transaction patterns
+                based on order months and hours.
+              </p>
+              <p>
+                The workflow includes data inspection and preparation,
+                exploratory data analysis (EDA), descriptive statistics,
+                variable relationship analysis, Pivot Table analysis, and the
+                development of a dashboard with business recommendations.
+              </p>
+
+              <h3 class="pizza-subheading">Project Objectives</h3>
+              <ul class="pizza-check-list">
+                <li>
+                  Identify pizza products with the highest sales volume and
+                  revenue.
+                </li>
+                <li>Analyze sales patterns based on order months and hours.</li>
+                <li>
+                  Identify the best-performing pizza categories and sizes.
+                </li>
+                <li>
+                  Understand the characteristics of the dataset through basic
+                  statistical analysis.
+                </li>
+                <li>
+                  Explore relationships between variables and develop
+                  recommendations based on the analysis results.
+                </li>
+              </ul>
+            </article>
+
+            <aside class="pizza-info-panel">
+              <h3>Project Information</h3>
+              <div class="pizza-info-row">
+                <span>Project Type</span
+                ><strong>Exploratory Data Analysis</strong>
+              </div>
+              <div class="pizza-info-row">
+                <span>Analysis Period</span
+                ><strong>January – December 2015</strong>
+              </div>
+              <div class="pizza-info-row">
+                <span>Primary Tool</span><strong>Microsoft Excel</strong>
+              </div>
+              <div class="pizza-info-row">
+                <span>Dataset</span
+                ><strong>Pizza Sales Transactions from Kaggle</strong>
+              </div>
+              <div class="pizza-info-row">
+                <span>Focus</span><strong>Sales & Business Performance</strong>
+              </div>
+              <div class="pizza-info-row">
+                <span>Deliverable</span
+                ><strong>EDA, Dashboard & Recommendations</strong>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 03. KEY METRICS
+         Figures are taken from the EDA_Analysis worksheet.
+      ========================================================== -->
+      <section class="pizza-section pizza-section-alt">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">KEY PERFORMANCE INDICATORS</p>
+            <h2>Annual Sales Snapshot</h2>
+            <p>An overview of sales performance based on the 2015 dataset.</p>
+          </div>
+
+          <div class="pizza-kpi-grid">
+            <article class="pizza-kpi-card">
+              <span class="pizza-kpi-label">Total Revenue</span>
+              <strong>$817,860.05</strong>
+              <small>Total sales revenue</small>
+            </article>
+            <article class="pizza-kpi-card">
+              <span class="pizza-kpi-label">Total Orders</span>
+              <strong>21,350</strong>
+              <small>Unique orders</small>
+            </article>
+            <article class="pizza-kpi-card">
+              <span class="pizza-kpi-label">Units Sold</span>
+              <strong>49,574</strong>
+              <small>Total pizza units sold</small>
+            </article>
+            <article class="pizza-kpi-card">
+              <span class="pizza-kpi-label">Average Order Value</span>
+              <strong>$38.31</strong>
+              <small>Average revenue per order</small>
+            </article>
+          </div>
+          <p class="pizza-footnote">
+            AOV is calculated by dividing total revenue by the number of unique
+            orders. The currency unit follows the format provided in the
+            dataset.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 04. ANALYSIS WORKFLOW
+      ========================================================== -->
+      <section class="pizza-section">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">METHODOLOGY</p>
+            <h2>Analysis Workflow</h2>
+          </div>
+
+          <div class="pizza-workflow-grid">
+            <article class="pizza-workflow-card">
+              <span>01</span>
+              <h3>Data Preparation</h3>
+              <p>
+                Inspecting the dataset structure and preparing the required
+                columns for sales analysis.
+              </p>
+            </article>
+            <article class="pizza-workflow-card">
+              <span>02</span>
+              <h3>Data Cleaning</h3>
+              <p>
+                Using the cleaned data worksheet as the analysis source and
+                ensuring that date, time, quantity, and price fields are ready
+                for processing.
+              </p>
+            </article>
+            <article class="pizza-workflow-card">
+              <span>03</span>
+              <h3>Exploratory Data Analysis</h3>
+              <p>
+                Calculating KPIs, descriptive statistics, distributions, and
+                correlations between numerical variables.
+              </p>
+            </article>
+            <article class="pizza-workflow-card">
+              <span>04</span>
+              <h3>Pivot Table Analysis</h3>
+              <p>
+                Grouping sales data by product, category, size, month, and order
+                hour.
+              </p>
+            </article>
+            <article class="pizza-workflow-card">
+              <span>05</span>
+              <h3>Dashboard & Insights</h3>
+              <p>
+                Presenting the analysis results in a dashboard and developing
+                conclusions and business recommendations.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 05. KEY FINDINGS
+         Figures and findings are aligned with the cleaned dataset.
+      ========================================================== -->
+      <section class="pizza-section pizza-section-alt">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">EXPLORATORY DATA ANALYSIS</p>
+            <h2>Key Findings</h2>
+            <p>
+              Key findings from the analysis of products, transaction times,
+              categories, and pizza sizes.
+            </p>
+          </div>
+
+          <div class="pizza-findings-grid">
+            <article class="pizza-finding-card">
+              <span class="pizza-finding-index">01 / PRODUCT VOLUME</span>
+              <h3>The Classic Deluxe Pizza</h3>
+              <strong>2,453 units</strong>
+              <p>Recorded the highest number of units sold in the dataset.</p>
+            </article>
+            <article class="pizza-finding-card">
+              <span class="pizza-finding-index">02 / PRODUCT REVENUE</span>
+              <h3>The Thai Chicken Pizza</h3>
+              <strong>$43,434.25</strong>
+              <p>Generated the highest revenue among all pizza products.</p>
+            </article>
+            <article class="pizza-finding-card">
+              <span class="pizza-finding-index">03 / MONTHLY SALES</span>
+              <h3>January</h3>
+              <strong>4,361 units</strong>
+              <p>
+                Recorded the highest number of units sold. January revenue
+                reached $71,620.15.
+              </p>
+            </article>
+            <article class="pizza-finding-card">
+              <span class="pizza-finding-index">04 / ORDER TIME</span>
+              <h3>12:00–12:59</h3>
+              <strong>2,520 orders</strong>
+              <p>
+                Recorded the highest number of unique orders within a single
+                hourly period.
+              </p>
+            </article>
+            <article class="pizza-finding-card">
+              <span class="pizza-finding-index">05 / CATEGORY</span>
+              <h3>Classic Category</h3>
+              <strong>26.91% revenue</strong>
+              <p>
+                Contributed the largest share of revenue, with 14,888 units
+                sold.
+              </p>
+            </article>
+            <article class="pizza-finding-card">
+              <span class="pizza-finding-index">06 / PIZZA SIZE</span>
+              <h3>Large (L)</h3>
+              <strong>18,956 units</strong>
+              <p>
+                The Large size recorded the highest number of units sold among
+                all pizza sizes.
+              </p>
+            </article>
+          </div>
+
+          <div class="pizza-stat-note">
+            <h3>Statistical & Relationship Analysis</h3>
+            <p>
+              Statistical analysis covers mean, median, mode, range, variance,
+              standard deviation, skewness, and correlations between Quantity,
+              Unit Price, and Total Price. Based on the workbook results, the
+              Quantity–Unit Price correlation is 0.007, Quantity–Total Price is
+              0.542, and Unit Price–Total Price is 0.836.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 06. DASHBOARD VIEW
+         Export the "Dashboard" worksheet as:
+         assets/Mini_Task_3_Dashboard.pdf
+      ========================================================== -->
+      <section class="pizza-section" id="pizza-dashboard">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">DATA VISUALIZATION</p>
+            <h2>Sales Performance Dashboard</h2>
+            <p>
+              A visual summary of the 2015 pizza sales analysis, presented
+              through a dashboard.
+            </p>
+          </div>
+
+          <div class="pizza-dashboard-frame">
+            <iframe
+              src="/assets/Final_project.pdf"
+              title="Pizza Sales Analysis Dashboard"
+              loading="lazy"
+              width="100%"
+              height="600"
+            >
+            </iframe>
+            <div class="pizza-dashboard-fallback">
+              <p>
+                Dashboard not displaying? Make sure the PDF file is placed in
+                the <code>assets</code> folder and named
+                <code>Final_project.pdf</code>.
+              </p>
+              <a href="/assets/Final_project.pdf" target="_blank" rel="noopener"
+                >Open Dashboard PDF ↗</a
+              >
+            </div>
+          </div>
+          <p class="pizza-footnote">
+            The dashboard is embedded from the PDF exported from the "Dashboard"
+            worksheet in the Excel workbook.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 07. BUSINESS RECOMMENDATIONS
+      ========================================================== -->
+      <section class="pizza-section pizza-section-alt">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">BUSINESS INSIGHTS</p>
+            <h2>Business Recommendations</h2>
+          </div>
+
+          <div class="pizza-recommendation-list">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>Product Strategy</h3>
+                <p>
+                  Maintain the performance of The Classic Deluxe Pizza as the
+                  product with the highest sales volume. Also evaluate The Thai
+                  Chicken Pizza as the product generating the highest revenue.
+                </p>
+              </div>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Monthly Sales Strategy</h3>
+                <p>
+                  Evaluate the factors contributing to the high sales volume in
+                  January to inform strategic planning for the following months.
+                </p>
+              </div>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Operational Planning</h3>
+                <p>
+                  Consider operational requirements between 12:00 and 12:59, as
+                  this period recorded the highest number of orders.
+                </p>
+              </div>
+            </article>
+            <article>
+              <span>04</span>
+              <div>
+                <h3>Category Strategy</h3>
+                <p>
+                  Maintain the performance of the Classic category through
+                  appropriate promotional strategies while continuing to monitor
+                  the contributions of other categories.
+                </p>
+              </div>
+            </article>
+            <article>
+              <span>05</span>
+              <div>
+                <h3>Production Planning</h3>
+                <p>
+                  Consider the high demand for Large (L) pizzas when planning
+                  production and raw material requirements.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 08. DATA LIMITATIONS
+      ========================================================== -->
+      <section class="pizza-section">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">SCOPE & LIMITATIONS</p>
+            <h2>Data Limitations</h2>
+          </div>
+          <div class="pizza-limitations">
+            <p>
+              The dataset does not include production cost information;
+              therefore, profit and profit margins cannot yet be calculated.
+            </p>
+            <p>
+              Inventory data is not available, so inventory requirements and
+              stock availability cannot be analyzed.
+            </p>
+            <p>
+              Customer information is not available, limiting further analysis
+              of customer characteristics and preferences.
+            </p>
+            <p>
+              Sales location information is not available, so regional sales
+              distribution cannot be analyzed.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+         PIZZA SALES PROJECT — 09. TOOLS & CLOSING
+      ========================================================== -->
+      <section class="pizza-section pizza-section-alt">
+        <div class="pizza-container">
+          <div class="pizza-section-heading">
+            <p class="section-subtitle">PROJECT DELIVERABLE</p>
+            <h2>Tools & Outcome</h2>
+          </div>
+          <div class="pizza-outcome-panel">
+            <div class="pizza-tags">
+              <span>Microsoft Excel</span><span>Pivot Table</span
+              ><span>Descriptive Statistics</span>
+              <span>Correlation Analysis</span><span>Dashboard</span>
+            </div>
+            <p>
+              This project delivers a summary of sales performance,
+              identification of top-performing products and periods, dashboard
+              visualizations, and initial recommendations to support sales
+              strategies and operational planning.
+            </p>
+            <a class="btn primary" href="index.html#projects"
+              >Back to All Projects</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+       PIZZA SALES PROJECT — FOOTER
+    ========================================================== -->
+    <footer class="pizza-project-footer">
+      <p>© 2026 Hendrawan. Data Analysis Portfolio.</p>
+    </footer>
+  </body>
+</html>
