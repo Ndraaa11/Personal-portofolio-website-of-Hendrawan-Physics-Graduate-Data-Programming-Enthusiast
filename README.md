@@ -4,7 +4,7 @@ Welcome to my personal portfolio repository.
 
 This repository contains my personal portfolio website, showcasing my background, technical skills, projects, certifications, and learning journey in data analytics and technology.
 
-🌐 **Live Portfolio:** [https://datawithhendrawan.vercel.app/](https://datawithhendrawan.vercel.app/)
+🌐 **Live Portfolio:** [https://datawithendrawan.vercel.app/](https://datawithendrawan.vercel.app/)
 
 ---
 
@@ -91,12 +91,12 @@ Gained experience in customer communication, product promotion, sales activities
 
 Visit my personal portfolio to explore my projects, certificates, and professional background.
 
-🔗 **[Explore My Portfolio](https://datawithhendrawan.vercel.app/)**
+🔗 **[Explore My Portfolio](https://datawithendrawan.vercel.app/)**
 
 ## Contact
 
 - **GitHub:** [github.com/Ndraaa11](https://github.com/Ndraaa11)
-- **Portfolio:** [datawithhendrawan.vercel.app](https://datawithhendrawan.vercel.app/)
+- **Portfolio:** [datawithendrawan.vercel.app](https://datawithendrawan.vercel.app/)
 
 ---
 
